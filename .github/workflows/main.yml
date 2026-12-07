@@ -1,4 +1,4 @@
-name: LEMP Server
+name: LEMP Server Images on Docker Hub
 on:
   push:
     branches:
