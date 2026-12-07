@@ -28,5 +28,5 @@ jobs:
       - name: Build Docker Images with their respective tags
         run: docker compose build
           
-      - name: Push Docker images to Docker Hub
+      - name: Push Docker images to my Docker Hub Registry
         run: docker compose push   
