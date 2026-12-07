@@ -5,7 +5,7 @@ on:
     - main
 jobs:
   Docker-LEMP:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     env:
       BUILD_NUMBER: ${{ github.run_number }}
     steps:
